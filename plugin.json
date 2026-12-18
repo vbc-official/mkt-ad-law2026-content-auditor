@@ -1,0 +1,17 @@
+{
+  "name": "mkt-ad-law2026-content-auditor",
+  "displayName": "Rà soát nội dung truyền thông và KOL theo Luật Quảng cáo 75/2025/QH15",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/mkt-ad-law2026-content-auditor",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Rà soát nội dung truyền thông và KOL theo Luật Quảng cáo 75/2025/QH15 - Kiểm toán và rà soát toàn diện nội dung bài viết, video quảng cáo | AI Skill SEO & Thương hiệu",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Áp dụng skill mkt-ad-law2026-content-auditor cho nghiệp vụ hiện tại",
+    "Kiểm tra dữ liệu đầu vào và checklist nghiệm thu cho mkt-ad-law2026-content-auditor"
+  ]
+}
